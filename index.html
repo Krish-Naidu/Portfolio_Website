@@ -1,344 +1,529 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Krish Naidu Portfolio Page</title>
-    <meta content="" name="description">
-    <meta content="" name="keywords">
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect">
-    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <!-- Main CSS File -->
-    <link href="assets/css/main.css" rel="stylesheet">
-  </head>
-  <body class="index-page">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krish Naidu â€” AI Developer &amp; Builder</title>
+  <meta name="description" content="Krish Naidu â€” London-based AI developer & A-Level student building smart web applications with Agentic AI, Google Gemini, Python, and modern web tech." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="grain">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header id="header" class="header dark-background d-flex flex-column">
-      <i class="header-toggle d-xl-none bi bi-list"></i>
-      <div class="profile-img">
-        <img src="assets/img/krish_cloud.jpg" alt="Krish Naidu" class="img-fluid rounded-circle" style="object-fit: cover; width: 160px; height: 160px; border-radius: 50%; border: 4px solid #222; background: #fff;">
-      </div>
-      <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <h1 class="sitename">Krish Naidu</h1>
+  <!-- Fixed Blurred Header + Reading Progress Bar -->
+  <header class="site-header">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Krish Naidu Home">
+        <span class="brand-glyph" aria-hidden="true">KN</span>
+        <span class="brand-text">Krish Naidu</span>
       </a>
-      <div class="social-links text-center">
-        <a href="https://x.com/KrishNaidu3549" class="twitter" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i></a>
-        <a href="https://www.linkedin.com/in/krish-naidu/" class="linkedin" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
-        <a href="https://github.com/Krish-Naidu" class="github" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-        <a href="mailto:krish.28.naidu@gmail.com" class="email"><i class="bi bi-envelope"></i></a>
-      </div>
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-          <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-          <li><a href="#stats"><i class="bi bi-bar-chart-line navicon"></i> Grades</a></li>
-          <li><a href="#skills"><i class="bi bi-bar-chart navicon"></i> Skills</a></li>
-          <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-          <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-        </ul>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
 
-    <main class="main">
-      <!-- Hero Section -->
-      <section id="hero" class="hero section dark-background">
-        <img src="assets/img/krish_cloud.jpg" alt="Krish Naidu" data-aos="fade-in" class="">
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
-          <h2>Krish Naidu</h2>
-          <p>I am a <span class="typed" data-typed-items="developer, student">developer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-        </div>
-      </section><!-- /Hero Section -->
+      <div class="header-right">
+        <a
+          class="mono-link hide-mobile"
+          href="assets/files/Krish_Naidu.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume â†—
+        </a>
+        <span class="magnetic-wrap hide-mobile">
+          <a class="pill-btn pill-btn-dark magnetic" href="#contact">
+            <span>Say hello</span>
+            <span class="arrow" aria-hidden="true">â†—</span>
+          </a>
+        </span>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#projects">01 / Work</a>
+        <a href="#experience">02 / Experience</a>
+        <a href="#leadership">03 / Leadership</a>
+        <a href="#contact">04 / Contact</a>
+        <a
+          href="assets/files/Krish_Naidu.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download Resume PDF â†—
+        </a>
+      </div>
+    </div>
+  </header>
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>Enthusiastic A-Level student with a strong interest in artificial intelligence, specializing in LLM-driven "vibe coding" for creative and efficient solutions.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4" align="center">
-            <img src="assets/img/krish_avatar.jpg" class="img-fluid" alt="" style="width: 70%; align-self: center;">
+  <main id="main">
+    <!-- =========================================================
+         HERO â€” Asymmetric Editorial Poster
+         ========================================================= -->
+    <section class="hero" id="top">
+      <div class="container">
+        <!-- Live Studio Status Rail -->
+        <div class="hero-rail">
+          <div class="status-tag">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="mono">Available for freelance &amp; AI projects</span>
           </div>
-          <div class="col-lg-8 content">
-            <h2>Vibe Coder -- Cool Geek who uses Agentic AI to build cool websites</h2>
-            <!-- Removed intro italic text as requested -->
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-<li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span><a href="https://github.com/Krish-Naidu" target="_blank" rel="noopener noreferrer">https://github.com/Krish-Naidu</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>LinkedIn:</strong>  <span><a href="https://linkedin.com/in/krish-naidu" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/krish-naidu</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>London</span></li>
-                </ul>
+          <div class="clock-tag mono">
+            <span>LONDON, UK</span>
+            <span class="divider" aria-hidden="true">/</span>
+            <span id="londonClock" class="tabular-nums">--:--:--</span>
+          </div>
+        </div>
+
+        <!-- Masked Line-Rise Massive Headline -->
+        <h1 class="hero-headline">
+          <span class="line-mask">
+            <span class="rise">Building <em class="serif-accent">smarter</em></span>
+          </span>
+          <span class="line-mask">
+            <span class="rise rise-delay-1">software with AI.</span>
+          </span>
+        </h1>
+
+        <!-- Bottom Split: Bio + Portrait Accent left, Magnetic CTAs + Socials right -->
+        <div class="hero-bottom">
+          <div class="hero-intro reveal">
+            <div class="portrait-chip">
+              <img
+                src="assets/img/krish_cloud.jpg"
+                alt="Krish Naidu outdoors in front of misty mountains"
+                loading="eager"
+              />
+              <div class="portrait-meta">
+                <span class="portrait-name">Krish Naidu</span>
+                <span class="mono portrait-role">17 Â· AI Developer &amp; Vibe Coder</span>
               </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>17</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>krish.28.naidu@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
             </div>
-            <p class="py-3">
-              Driven by a fascination with how smart systems work and the endless possibilities of technology, I'm a 17-year-old on a mission to master Artificial Intelligence and Computer Science. I'm actively building my skills in Python, HTML, JavaScript and CSS. Inspired by the potential for AI to solve complex, real-world challenges.
+            <p class="lead-copy">
+              London-based student on a mission to master Artificial Intelligence and Computer Science â€” pairing Agentic AI workflows, Python, and modern web code to ship fast, useful products.
             </p>
           </div>
-        </div>
 
-      </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Stats Section -->
-    <section id="stats" class="stats section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Grades</h2>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center align-items-center" style="text-align: center;">
-          <div class="col-lg-4 col-md-6 d-flex justify-content-center">
-            <div class="stats-item">
-              <img src="assets/img/portfolio/maths.png" alt="Maths" style="width:64px;height:64px;object-fit:cover;border-radius:50%;margin-bottom:10px;">
-              <p style="margin:0;"><strong style="font-weight: bold;">Maths <span style=\"font-weight:normal;font-size:0.95em;\">(predicted grades)</span></strong></p>
-              <span style="font-size:2rem;font-weight:600;display:block;">A*</span>
+          <div class="hero-actions reveal">
+            <div class="cta-pair">
+              <span class="magnetic-wrap">
+                <a class="pill-btn pill-btn-cobalt magnetic" href="#contact">
+                  <span>Start a conversation</span>
+                  <span class="arrow" aria-hidden="true">â†—</span>
+                </a>
+              </span>
+              <span class="magnetic-wrap">
+                <a class="pill-btn pill-btn-outline magnetic" href="#projects">
+                  <span>Explore work</span>
+                  <span class="arrow" aria-hidden="true">â†“</span>
+                </a>
+              </span>
             </div>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex justify-content-center">
-            <div class="stats-item">
-              <img src="assets/img/portfolio/computer.png" alt="Computer Science" style="width:64px;height:64px;object-fit:cover;border-radius:50%;margin-bottom:10px;">
-              <p style="margin:0;"><strong style="font-weight: bold;">Computer Science <span style=\"font-weight:normal;font-size:0.95em;\">(predicted grades)</span></strong></p>
-              <span style="font-size:2rem;font-weight:600;display:block;">A*</span>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex justify-content-center">
-            <div class="stats-item">
-              <img src="assets/img/portfolio/physics.png" alt="Physics" style="width:64px;height:64px;object-fit:cover;border-radius:50%;margin-bottom:10px;">
-              <p style="margin:0;"><strong style="font-weight: bold;">Physics <span style=\"font-weight:normal;font-size:0.95em;\">(predicted grades)</span></strong></p>
-              <span style="font-size:2rem;font-weight:600;display:block;">A*</span>
-            </div>
-          </div>
-        </div>
 
-      </div>
-
-    </section><!-- /Stats Section -->
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Here are some of the technical skills I am most confident in and use regularly for my projects and learning.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row skills-content skills-animation">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-        </div>
-
-        <div class="col-lg-6">
-        <div class="progress">
-              <span class="skill"><span>JavaScript</span> <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-   
-            <div class="progress">
-              <span class="skill"><span>Python</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-          </div>
-        </div>
-      </div>
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>Certifications, projects, work experience highlights:  
-          <a href="assets/files/Krish_Naidu.pdf" target="_blank">Download Resume PDF</a>
-        </p>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Certifications</h3>
-            <div class="resume-item">
-              <h4>AWS Cloud Practitioner Essentials</h4>
-              <p>Acquired foundational knowledge of AWS cloud services (EC2, S3, Lambda), cloud architecture principles, and best practices. Developed skills to design scalable, secure, and cost-effective cloud solutions for modern applications.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Harvard Certification (Python)</h4>
-              <p>Completed Harvard's Python certification, gaining a strong foundation in Python programming, data structures, and algorithms. Developed practical skills in writing clean, efficient code and building real-world applications using Python.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Saylor Academy: CS105 Introduction to Python</h4>
-              <p>Completed a comprehensive course on Python fundamentals, data structures, algorithms, and OOP. Developed proficiency in writing clean, efficient code and building modular, reusable applications.</p>
-            </div>
-            <h3 class="resume-title">Projects</h3>
-            <div class="resume-item">
-              <h4>Barclays Developer Programme (2024)</h4>
-              <ul>
-                <li>Coded a checklist application as part of Barclays’ developer programme, enhancing software development and problem-solving skills.</li>
-                <li>Worked with industry-standard tools and agile methodologies, improving ability to deliver high-quality work under time constraints.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Personal Knowledge Genie using Google Gemini &nbsp;</h4>
-              <ul>
-                <li>Developed a Google Gemini AI project focused on personal knowledge management and automation.</li>
-                <li>Leveraged RAG (Retrieval Augmented Generation) workflows.</li>
-                <li>Emphasized modular design, scalability, and real-world impact to help students learn faster.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-6" >
-            <h3 class="resume-title">Work Experience</h3>
-            <div class="resume-item">
-              <h4>AI Application Development Intern</h4>
-              <h5>COOLGEEK Consulting, London | 2 months</h5>
-              <ul>
-                <li>Leveraged Generative AI (GenAI) and Agentic AI technologies to build innovative applications.</li>
-                <li>Created user-focused solutions, improved communication and collaboration through team meetings and presentations.</li>
-                <li>Built skills on GitHub Copilot Agent, Gemini Code Assist & Replit Agent.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Student Work Experience</h4>
-              <h5>Atos UK | 1 week</h5>
-              <ul>
-                <li>Learned how Atos was using Generative AI (GenAI) and Agentic AI technologies.</li>
-                <li>Observed real-world projects that utilize LLMs such as Google Gemini and OpenAI.</li>
-                <li>Gained insights into the practical applications of AI in business settings.</li>
-              </ul>
-            </div>
-            <h3 class="resume-title">Volunteering & Leadership</h3>
-            <div class="resume-item">
-              <h4>Duke of Edinburgh’s Award (DoFE) <span style="font-size:0.9em;">2025</span></h4>
-              <ul>
-                <li>Completed challenges in volunteering, physical activities, and skill development, cultivating resilience, teamwork, and leadership.</li>
-                <li>Engaged in community service projects, deepening social responsibility and collaborative skills.</li>
-                <li>Expedition tested problem-solving and decision-making under pressure.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Maths Challenge – Silver Award <span style="font-size:0.9em;">2025</span></h4>
-              <ul>
-                <li>Achieved Silver award in a national mathematics competition, demonstrating strong analytical and problem-solving skills under timed conditions.</li>
-                <li>Sharpened critical thinking and methodical problem-solving, transferable to programming and technical projects.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Hosted Chess Club at Local Library <span style="font-size:0.9em;">2024</span></h4>
-              <ul>
-                <li>Organized and led weekly chess club sessions, creating an inclusive environment for participants of all ages and skill levels.</li>
-                <li>Developed leadership and organizational skills by planning sessions, teaching strategies, and managing group dynamics.</li>
-                <li>Fostered patience and empathy, tailoring teaching to suit beginners and advanced players, building community connection.</li>
-              </ul>
+            <div class="hero-socials mono">
+              <a href="https://github.com/Krish-Naidu" target="_blank" rel="noopener noreferrer">GitHub â†—</a>
+              <a href="https://www.linkedin.com/in/krish-naidu/" target="_blank" rel="noopener noreferrer">LinkedIn â†—</a>
+              <a href="https://x.com/KrishNaidu3549" target="_blank" rel="noopener noreferrer">X â†—</a>
+              <a href="assets/files/Krish_Naidu.pdf" target="_blank" rel="noopener noreferrer">Resume PDF â†—</a>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- /Resume Section -->
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>Get in touch with Krish Naidu directly using the details below.
-        <p></p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Location</h3>
-                  <p>South Woodford, London, UK</p>
-                </div>
-              </div><!-- End Info Item -->
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Me</h3>
-                  <p>krish.28.naidu@gmail.com</p>
-                </div>
-              </div><!-- End Info Item -->
-              <iframe src="https://www.google.com/maps?q=South+Woodford,+London,+UK&output=embed" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen loading="lazy"></iframe>
-            </div>
+    <!-- =========================================================
+         01 / SELECTED WORK â€” Full-Row Inversion Editorial Index
+         ========================================================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow mono">01 / Selected Work &amp; Focus</span>
+            <h2 class="section-title">What I <em class="serif-accent">build</em></h2>
           </div>
-          <div class="col-lg-7">
-          </div><!-- End Contact Form -->
+          <p class="section-note">
+            From Retrieval-Augmented AI tools to agile web apps â€” built with curiosity, speed, and real-world purpose.
+          </p>
+        </div>
+
+        <div class="index-list">
+          <!-- Row 01 -->
+          <article class="index-row reveal">
+            <div class="index-row-top">
+              <span class="index-num mono">01</span>
+              <h3 class="index-title">Personal Knowledge Genie</h3>
+              <span class="index-arrow" aria-hidden="true">â†—</span>
+            </div>
+            <div class="index-row-body">
+              <p class="index-desc">
+                An AI-powered knowledge management and study automation tool powered by Google Gemini. Designed around Retrieval Augmented Generation (RAG) workflows with modular architecture so students can synthesize notes and learn faster.
+              </p>
+              <ul class="index-deliverables mono">
+                <li>â†’ Google Gemini LLM</li>
+                <li>â†’ RAG Workflows</li>
+                <li>â†’ Modular Python Design</li>
+                <li>â†’ Knowledge Automation</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Row 02 -->
+          <article class="index-row reveal">
+            <div class="index-row-top">
+              <span class="index-num mono">02</span>
+              <h3 class="index-title">Barclays Developer Programme</h3>
+              <span class="index-arrow" aria-hidden="true">â†—</span>
+            </div>
+            <div class="index-row-body">
+              <p class="index-desc">
+                Built a clean, functional checklist application as part of Barclays' 2024 developer programme. Worked with industry-standard development practices and agile workflows to ship polished software under tight deadlines.
+              </p>
+              <ul class="index-deliverables mono">
+                <li>â†’ Checklist Web App</li>
+                <li>â†’ Agile Sprints (2024)</li>
+                <li>â†’ HTML / CSS / JavaScript</li>
+                <li>â†’ Real-World Delivery</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Row 03 -->
+          <article class="index-row reveal">
+            <div class="index-row-top">
+              <span class="index-num mono">03</span>
+              <h3 class="index-title">Agentic AI &amp; Vibe Coding</h3>
+              <span class="index-arrow" aria-hidden="true">â†—</span>
+            </div>
+            <div class="index-row-body">
+              <p class="index-desc">
+                Using modern AI coding agents and cloud foundations to take web ideas from blank canvas to interactive prototypes quickly â€” combining human design judgment with LLM speed.
+              </p>
+              <ul class="index-deliverables mono">
+                <li>â†’ GitHub Copilot Agent</li>
+                <li>â†’ Gemini Code Assist</li>
+                <li>â†’ Replit Agent</li>
+                <li>â†’ AWS (EC2 Â· S3 Â· Lambda)</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-    </section><!-- /Contact Section -->
+    <!-- =========================================================
+         02 / EXPERIENCE & ARSENAL â€” Full-Bleed Midnight Indigo Band
+         ========================================================= -->
+    <section class="section section-dark" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow mono eyebrow-acid">02 / Track Record</span>
+            <h2 class="section-title">Experience &amp; <em class="serif-accent serif-acid">Credentials</em></h2>
+          </div>
+          <p class="section-note section-note-dark">
+            Hands-on industry placements applying Generative &amp; Agentic AI, backed by cloud and Python certifications.
+          </p>
+        </div>
 
+        <div class="dark-split">
+          <!-- Left Column: Experience & Certifications Cards -->
+          <div class="dark-cards">
+            <article class="dark-card reveal">
+              <div class="dark-card-head">
+                <span class="mono dark-num">EXP / 01</span>
+                <span class="mono dark-badge">2 MONTHS Â· LONDON</span>
+              </div>
+              <h3>AI Application Development Intern</h3>
+              <p class="dark-org">COOLGEEK Consulting</p>
+              <ul class="dark-bullets">
+                <li>Leveraged Generative AI (GenAI) and Agentic AI technologies to build innovative, user-focused applications.</li>
+                <li>Collaborated closely in team meetings and product presentations to iterate on user solutions.</li>
+                <li>Built daily fluency across GitHub Copilot Agent, Gemini Code Assist, and Replit Agent.</li>
+              </ul>
+            </article>
+
+            <article class="dark-card reveal">
+              <div class="dark-card-head">
+                <span class="mono dark-num">EXP / 02</span>
+                <span class="mono dark-badge">1 WEEK Â· UK</span>
+              </div>
+              <h3>Student Work Experience</h3>
+              <p class="dark-org">Atos UK</p>
+              <ul class="dark-bullets">
+                <li>Explored how enterprise engineering teams deploy Generative AI and Agentic AI at scale.</li>
+                <li>Observed production projects powered by LLMs including Google Gemini and OpenAI.</li>
+                <li>Gained firsthand perspective on turning AI experiments into measurable business value.</li>
+              </ul>
+            </article>
+
+            <!-- Certifications Sub-block -->
+            <div class="certs-block reveal">
+              <h3 class="mono certs-label">VERIFIED CERTIFICATIONS</h3>
+              <div class="cert-list">
+                <div class="cert-item">
+                  <div class="cert-item-top">
+                    <h4>AWS Cloud Practitioner Essentials</h4>
+                    <span class="mono cert-tag">AWS</span>
+                  </div>
+                  <p>Foundational mastery of EC2, S3, Lambda, cloud architecture, security, and cost-effective scaling.</p>
+                </div>
+
+                <div class="cert-item">
+                  <div class="cert-item-top">
+                    <h4>Harvard Certification (Python)</h4>
+                    <span class="mono cert-tag">HARVARD</span>
+                  </div>
+                  <p>Strong foundation in Python programming, data structures, algorithms, and clean production code.</p>
+                </div>
+
+                <div class="cert-item">
+                  <div class="cert-item-top">
+                    <h4>CS105: Introduction to Python</h4>
+                    <span class="mono cert-tag">SAYLOR</span>
+                  </div>
+                  <p>Comprehensive fundamentals covering algorithms, OOP, and modular, reusable application design.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Editorial Dossier Panel -->
+          <aside class="sticky-panel reveal" aria-label="Builder profile and toolkit">
+            <div class="dossier-top">
+              <img
+                src="assets/img/krish_avatar.jpg"
+                alt="Illustrated portrait of Krish Naidu"
+                class="dossier-avatar"
+                loading="lazy"
+              />
+              <div>
+                <span class="mono dossier-kicker">THE APPROACH</span>
+                <h3>Cool Geek Ã— Agentic AI</h3>
+              </div>
+            </div>
+
+            <div class="principles">
+              <div class="principle">
+                <span class="glyph" aria-hidden="true">âš¡</span>
+                <div>
+                  <strong>Fast from idea to prototype</strong>
+                  <p>Using LLM coding agents to ship real interactive builds instead of getting stuck in theory.</p>
+                </div>
+              </div>
+              <div class="principle">
+                <span class="glyph" aria-hidden="true">â—†</span>
+                <div>
+                  <strong>Clean Python &amp; web core</strong>
+                  <p>Grounded in algorithms, modular code, and modern web fundamentals.</p>
+                </div>
+              </div>
+              <div class="principle">
+                <span class="glyph" aria-hidden="true">â–²</span>
+                <div>
+                  <strong>Built for real impact</strong>
+                  <p>Focused on practical tools that help students, teams, and communities work smarter.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="toolkit-block">
+              <span class="mono dossier-kicker">TOOLS &amp; LANGUAGES</span>
+              <div class="tool-chips mono">
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Google Gemini</span>
+                <span>RAG</span>
+                <span>Copilot Agent</span>
+                <span>Gemini Code Assist</span>
+                <span>Replit Agent</span>
+                <span>AWS</span>
+              </div>
+            </div>
+
+            <span class="magnetic-wrap full-width">
+              <a
+                class="pill-btn pill-btn-acid magnetic full-width"
+                href="assets/files/Krish_Naidu.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Download full Resume PDF</span>
+                <span class="arrow" aria-hidden="true">â†—</span>
+              </a>
+            </span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 / LEADERSHIP & AWARDS â€” Neo-Editorial Hard-Shadow Cards
+         ========================================================= -->
+    <section class="section" id="leadership">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow mono">03 / Beyond the Screen</span>
+            <h2 class="section-title">Leadership &amp; <em class="serif-accent">Awards</em></h2>
+          </div>
+          <p class="section-note">
+            Problem-solving, resilience, and teaching outside the code editor.
+          </p>
+        </div>
+
+        <div class="brutal-grid">
+          <article class="brutal-card reveal">
+            <div class="brutal-top">
+              <span class="brutal-badge mono">2025</span>
+              <span class="brutal-symbol" aria-hidden="true">â—†</span>
+            </div>
+            <h3>Duke of Edinburgh's Award (DoFE)</h3>
+            <p>
+              Completed volunteering, physical, and skill challenges alongside community service and an expedition that tested teamwork, adaptability, and decision-making under pressure.
+            </p>
+            <div class="brutal-foot mono">RESILIENCE Â· TEAMWORK Â· COMMUNITY</div>
+          </article>
+
+          <article class="brutal-card reveal">
+            <div class="brutal-top">
+              <span class="brutal-badge mono">2025</span>
+              <span class="brutal-symbol" aria-hidden="true">â–²</span>
+            </div>
+            <h3>Maths Challenge â€” Silver Award</h3>
+            <p>
+              Awarded Silver in a national mathematics competition, sharpening methodical reasoning and analytical problem-solving under strict timed conditions.
+            </p>
+            <div class="brutal-foot mono">ANALYTICAL THINKING Â· LOGIC</div>
+          </article>
+
+          <article class="brutal-card reveal">
+            <div class="brutal-top">
+              <span class="brutal-badge mono">2024</span>
+              <span class="brutal-symbol" aria-hidden="true">â™Ÿ</span>
+            </div>
+            <h3>Local Library Chess Club Host</h3>
+            <p>
+              Organized and led weekly inclusive chess club sessions for beginners and experienced players alike â€” planning sessions, teaching strategy, and building community connection.
+            </p>
+            <div class="brutal-foot mono">MENTORSHIP Â· LEADERSHIP</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 / CONTACT â€” Full-Bleed Electric Cobalt Block
+         ========================================================= -->
+    <section class="section section-cobalt" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <span class="eyebrow mono eyebrow-light">04 / Contact</span>
+            <h2 class="contact-headline">
+              Let's build<br />something <em class="serif-accent serif-acid">bold.</em>
+            </h2>
+            <p class="contact-sub">
+              Open to freelance web builds, AI prototypes, internships, and interesting collaborations.
+            </p>
+
+            <dl class="studio-dl">
+              <div>
+                <dt class="mono">LOCATION</dt>
+                <dd>South Woodford, London, UK</dd>
+              </div>
+              <div>
+                <dt class="mono">DIRECT EMAIL</dt>
+                <dd class="email-dd">
+                  <a href="mailto:krish.28.naidu@gmail.com">krish.28.naidu@gmail.com</a>
+                  <button
+                    type="button"
+                    class="copy-pill mono"
+                    id="copyEmailBtn"
+                    data-email="krish.28.naidu@gmail.com"
+                  >
+                    Copy
+                  </button>
+                </dd>
+              </div>
+              <div>
+                <dt class="mono">AVAILABILITY</dt>
+                <dd>Open for freelance &amp; student roles</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form reveal" id="quickContactForm">
+            <div class="field">
+              <label for="senderName" class="mono">YOUR NAME</label>
+              <input id="senderName" name="name" type="text" placeholder="Alex Mercer" required />
+            </div>
+            <div class="field">
+              <label for="senderTopic" class="mono">WHAT ARE WE BUILDING?</label>
+              <input id="senderTopic" name="topic" type="text" placeholder="An AI web app, portfolio, or internship chat..." required />
+            </div>
+            <div class="field">
+              <label for="senderNotes" class="mono">QUICK DETAILS (OPTIONAL)</label>
+              <textarea id="senderNotes" name="notes" rows="2" placeholder="Timeline, links, or idea overview..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <span class="magnetic-wrap">
+                <button type="submit" class="pill-btn pill-btn-acid magnetic">
+                  <span>Open in Email</span>
+                  <span class="arrow" aria-hidden="true">â†—</span>
+                </button>
+              </span>
+              <span class="form-hint mono" id="formHint">Opens your default mail app prefilled</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
-      <footer id="footer" class="footer position-relative light-background">
-        <div class="container">
+  <!-- =========================================================
+       FOOTER â€” Midnight Indigo + Giant Hover-Flood Wordmark
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bar mono">
+        <span>SOUTH WOODFORD, LONDON, UK</span>
+        <div class="footer-links">
+          <a href="https://github.com/Krish-Naidu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/krish-naidu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/KrishNaidu3549" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="assets/files/Krish_Naidu.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
         </div>
-      </footer>
-      <!-- Scroll Top -->
-      <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-      <!-- Preloader -->
-      <div id="preloader"></div>
-      <!-- Vendor JS Files -->
-      <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-      <script src="assets/vendor/php-email-form/validate.js"></script>
-      <script src="assets/vendor/aos/aos.js"></script>
-      <script src="assets/vendor/typed.js/typed.umd.js"></script>
-      <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-      <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-      <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-      <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-      <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-      <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-      <!-- Main JS File -->
-      <script src="assets/js/main.js"></script>
-    </body>
-  </html>
+        <span>Â© <span id="year">2026</span> KRISH NAIDU</span>
+      </div>
+    </div>
+
+    <div class="watermark-wrap" aria-hidden="true">
+      <a href="#top" class="watermark" title="Back to top">KRISH NAIDU</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
